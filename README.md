@@ -1,5 +1,5 @@
 
-# deep learning
+# Language Classification
 
 Dil tespiti için modelleme.
 
@@ -39,6 +39,7 @@ Dil tespiti için modelleme.
 | Wav2Vec2 | 99.9% |
 | SEW | 99.8% |
 | UniSpeech | 99.8% |
+| AST | 99.8% |
 
 ## Linkler
 - [Rapor](https://drive.google.com/file/d/1zJBVLna4MDTQYdpsPnncKtiOXSQbfyeE/view?usp=sharing)
@@ -46,3 +47,4 @@ Dil tespiti için modelleme.
 - [Wav2Vec2-Colab](https://colab.research.google.com/drive/1h6OwznesA-3a8ENRYH52ywShigV4ytBP?usp=sharing)
 - [SEW-Colab](https://colab.research.google.com/drive/17TRUilbjEK_qN024t_tyRwMOmKcexrDQ?usp=sharing)
 - [UniSpeech-Colab](https://colab.research.google.com/drive/1EO6urUAjY9l6n6cqFFvTPqNkA8QPYyUP?usp=sharing)
+- [AST-Colab](https://colab.research.google.com/drive/1iypQYE7wjmePu4T7QNfrgfTuG5wh8i9F?usp=sharing)
