@@ -35,8 +35,8 @@ Dil tespiti için modelleme.
 
 | Kullanilan Modeller             | Overall Accuracy    |
 | ----------------- | ------------------------------------------------------------------ |
-| Hubert | 99.8% |
-| Wav2Vec2 | 99.9% |
+| Hubert | 99.9% |
+| Wav2Vec2 | 99.8% |
 | SEW | 99.8% |
 | UniSpeech | 99.8% |
 | AST | 99.8% |
